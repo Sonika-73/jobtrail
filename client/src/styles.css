@@ -1,0 +1,16 @@
+:root { --ink:#17324d; --paper:#eef3f6; --card:#fff; --line:#b8c9d6; --go:#0f7b6c; --warn:#b45309; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 "Trebuchet MS", system-ui, sans-serif; }
+main { max-width:1200px; margin:auto; padding:24px 16px; }
+h1 { margin:0; font-size:2rem; } h2 { font-size:1rem; border-bottom:3px solid var(--go); } h2 span { float:right; }
+h3, article p { margin:0 0 4px; overflow-wrap:anywhere; }
+form, .tools { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; align-items:center; }
+input, select, button { font:inherit; color:inherit; padding:7px 10px; border:1px solid var(--line); border-radius:4px; background:var(--card); }
+form input { flex:1 1 180px; } button { cursor:pointer; } form button:not([type]) { background:var(--go); color:#fff; }
+a { color:var(--go); }
+.board { display:grid; grid-template-columns:repeat(5,minmax(190px,1fr)); gap:12px; overflow-x:auto; }
+article { background:var(--card); border-left:4px solid var(--line); padding:10px; margin-bottom:10px; cursor:grab; }
+article.stale { border-color:var(--warn); } article strong { color:var(--warn); display:block; }
+article select, article button { font-size:.85rem; padding:3px 6px; margin:6px 4px 0 0; }
+.empty { border:1px dashed var(--line); padding:12px; }
+.error { color:#a11; background:#fde8e8; padding:8px 12px; }
