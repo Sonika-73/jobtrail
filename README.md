@@ -1,3 +1,4 @@
+
 # JobTrail
 A job application tracker. Job seekers lose track of where they applied and when to follow up; JobTrail shows the whole pipeline on one board.
 
@@ -37,26 +38,39 @@ Needs Node.js 20+ and MongoDB (local, Atlas, or `docker compose up -d`).
 Open http://localhost:5173. Run tests with `cd server && npm test`.
 
 ## Testing
-Automated tests cover input validation, malformed requests, reminders, statistics and CSV safety. They do not use a database.
+Run `cd server && npm test`. All 5 automated tests passed and the React production build succeeded in the environment where the code was generated. The tests cover input validation, malformed JSON, reminders, statistics and CSV safety. They do not use a database, so database operations need the manual checks below.
 
 Manual checklist (tick after running):
 - [ ] Add a job and reload: it persists
 - [ ] Drag to another column: history updates
 - [ ] Edit, delete and search
-- [ ] Export CSV
-- [ ] Stop the API: the UI shows an error
+- [x] Export CSV
+- [ ] Stop the API, then try an action: an error appears
+
+Setup note: run `npm install` inside `server` and `client`, not the project root. Docker is optional if MongoDB is installed locally.
 
 ## Known limitations
-- No authentication; run it for a single user only
+- No authentication; intended for a single user
 - No pagination; search is client-side
 - Drag and drop does not work on most touch screens (use the status menu)
 - Reminders appear in the app only
+- No automated tests for database operations or React components
 
 ## Screenshots
-_Add screenshots to `docs/` and link them here._
+### Empty board
+![Empty board](docs/Screenshot%202026-12-17%20085059.png)
 
-## AI development experience (Code0)
-_To be completed after using Code0. Record only what you actually did._
+### Changing a job status
+![Changing a job status](docs/Screenshot%202026-12-17%20085148.png)
+
+### CSV export
+![CSV export](docs/Screenshot%202026-12-17%20085302.png)
+
+## AI development experience
+Claude (by Anthropic) wrote the initial code, tests and README.
+
+### Code0
+_Add only the tasks you actually performed with Code0._
 
 | Task | What I asked Code0 | What I verified myself | Outcome |
 |---|---|---|---|
