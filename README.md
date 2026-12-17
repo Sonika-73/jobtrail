@@ -76,3 +76,7 @@ Claude (by Anthropic) wrote the initial code, tests and README.
 | 2. Testing | Add create, update and delete tests using mongodb-memory-server | Pending | Code0 wrote a new file, crud.test.js; test results pending |
 | 3. New feature | Add an optional location field to the model, validation, form, card and CSV export | Pending | Code0's first edit to model.js failed to match the file; final result pending |
 
+#### Code0 screenshots
+![Code0 explaining the Add job flow](docs/code0-explain.png)
+![Code0 writing CRUD tests](docs/code0-tests.png)
+![Code0 adding a location field](docs/code0-location.png)
