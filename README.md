@@ -70,10 +70,9 @@ Setup note: run `npm install` inside `server` and `client`, not the project root
 Claude (by Anthropic) wrote the initial code, tests and README.
 
 ### Code0
-_Add only the tasks you actually performed with Code0._
-
 | Task | What I asked Code0 | What I verified myself | Outcome |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1. Understanding | Explain the "Add job" flow from the form to MongoDB | Pending | Code0 traced the flow through Form.jsx, App.jsx, api.js, routes.js and logic.js |
+| 2. Testing | Add create, update and delete tests using mongodb-memory-server | Pending | Code0 wrote a new file, crud.test.js; test results pending |
+| 3. New feature | Add an optional location field to the model, validation, form, card and CSV export | Pending | Code0's first edit to model.js failed to match the file; final result pending |
+
